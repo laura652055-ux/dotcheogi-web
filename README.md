@@ -1,5 +1,36 @@
 # 닷처기 (dotcheogi)
 
+## English
+
+Dotcheogi is a practice site for Korean certification exams and language vocabulary, with a black-and-white pixel design. Solve questions, review only the ones you got wrong, and see where you are weak.
+
+**Subjects**
+- Engineer Information Processing (practical exam): 49 questions
+- ADsP (Advanced Data Analytics Semi-Professional): 37 questions, with a 40% cut-off for each part
+- TOEIC vocabulary: 1,250 words (TSL 1.2) and general English vocabulary: 1,809 words (NGSL 1.2)
+- Chinese HSK 3.0 vocabulary: 5,363 words, levels 1–6
+
+Vocabulary questions are generated from the word lists, not written by hand.
+
+**Study modes:** learn (explanation right after each question), mock exam (random questions that keep each part's share), wrong answers only, and flashcards.
+
+**English extras:** a daily speaking routine with 90 self-talk questions based on OPIc topics, a notes page for useful expressions, and 19 YouTube listening channels.
+
+**Tech:** React 19, Vite, react-router-dom 7, localStorage (no server), Galmuri pixel font, Vercel.
+
+**Run**
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
+
+The word lists are under CC BY-SA 4.0 and MIT licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Built with AI coding tools (Claude Code). The rest of this README is in Korean.
+
+---
+
 자격증 **문제풀이** 사이트. 순수 흑백 도트 디자인.
 
 문제를 풀고, 틀린 것만 다시 보고, 어디가 약한지 본다.
